@@ -1,13 +1,13 @@
 
-# 🚀 SAKATA BAILEYS
+# 👀 XZY BAILEYS
 
 <p align="center">
-  <img src="https://j.top4top.io/p_3965u41qq1.jpg" width="160" alt="SAKATA BAILEYS">
+  <img src="https://j.top4top.io/p_3965u41qq1.jpg" width="160" alt="XZY BAILEYS">
 </p>
 
 <p align="center">
   <b>Advanced WhatsApp Web API Library</b><br>
-  Modified Baileys by Sakata Official
+  Modified Baileys by XzyBaileys
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 ## 📖 Introduction
 
-SAKATA BAILEYS is a modified WhatsApp Web API library based on WhiskeySockets Baileys, developed by Sakata Official.
+XZY BAILEYS is a modified WhatsApp Web API library based on WhiskeySockets Baileys, developed by XzyBaileys.
 
 Designed for WhatsApp bot developers with enhanced messaging capabilities, Rich Messages, authentication support, media processing, and additional WhatsApp features.
 
@@ -29,14 +29,14 @@ Designed for WhatsApp bot developers with enhanced messaging capabilities, Rich 
 
 ## 📦 Installation
 
-SAKATA BAILEYS can be installed directly from GitHub.
+XZY BAILEYS can be installed directly from GitHub.
 
 ### Method 1 — GitHub Installation (Recommended)
 
 Install using npm:
 
 ```bash
-npm install github:SakataOffcReal/baileys
+npm install github:pou-code-new/xzybaileys
 ```
 
 ### Method 2 — Package.json
@@ -46,7 +46,7 @@ Add the following configuration to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@whiskeysockets/baileys": "github:SakataOffcReal/baileys",
+    "@whiskeysockets/baileys": "github:pou-code-new/xzybaileys",
     "jimp": "^1.6.1"
   }
 }
@@ -77,7 +77,7 @@ const {
 
 ---
 
-## ✨ Features
+## 🔥 Features
 
 - Improved Connection Handling
 - Pairing Code Authentication
@@ -164,7 +164,7 @@ Supported message types:
 
 ```js
 await sock.sendMessage(jid, {
-  text: "Hello from SAKATA BAILEYS!"
+  text: "Hello from XzyBaileys!"
 });
 ```
 
@@ -173,7 +173,7 @@ await sock.sendMessage(jid, {
 ```js
 await sock.sendMessage(jid, {
   image: { url: "./image.jpg" },
-  caption: "SAKATA BAILEYS"
+  caption: "XzyBaileys"
 });
 ```
 
@@ -211,7 +211,7 @@ await sock.sendMessage(jid, {
 await sock.sendMessage(jid, {
   document: { url: "./document.pdf" },
   mimetype: "application/pdf",
-  fileName: "SAKATA.pdf"
+  fileName: "XzyBaileys.pdf"
 });
 ```
 
@@ -229,7 +229,7 @@ await sock.sendMessage(jid, {
 await sock.sendMessage(jid, {
   video: { url: "./animation.mp4" },
   gifPlayback: true,
-  caption: "SAKATA GIF"
+  caption: "XzyBaileys"
 });
 ```
 
@@ -253,12 +253,12 @@ await sock.sendMessage(jid, {
 ```js
 await sock.sendMessage(jid, {
   contacts: {
-    displayName: "Sakata Official",
+    displayName: "XzyBaileys",
     contacts: [{
       vcard: [
         "BEGIN:VCARD",
         "VERSION:3.0",
-        "FN:Sakata Official",
+        "FN:XzyBaileys",
         "TEL;type=CELL:+6281234567890",
         "END:VCARD"
       ].join("\n")
@@ -295,14 +295,14 @@ await sock.sendMessage(jid, {
 
 ---
 
-## ❤️ Reaction Message
+## 🤪 Reaction Message
 
 Send a reaction to an existing message:
 
 ```js
 await sock.sendMessage(jid, {
   react: {
-    text: "❤️",
+    text: "🤪",
     key: message.key
   }
 });
@@ -317,7 +317,7 @@ Create a poll:
 ```js
 await sock.sendMessage(jid, {
   poll: {
-    name: "SAKATA BAILEYS",
+    name: "XzyBaileys",
     values: [
       "Option 1",
       "Option 2",
@@ -357,7 +357,7 @@ console.log(metadata);
 ```js
 await sock.groupUpdateSubject(
   jid,
-  "SAKATA BAILEYS"
+  "XzyBaileys"
 );
 ```
 
@@ -366,7 +366,7 @@ await sock.groupUpdateSubject(
 ```js
 await sock.groupUpdateDescription(
   jid,
-  "Official SAKATA BAILEYS"
+  "XzyBaileys"
 );
 ```
 
@@ -388,13 +388,13 @@ Example usage:
 
 ```js
 await sock.sendMessage(m.chat, {
-  text: "Sakata #1"
+  text: "XzyBaileys"
 }, {
   noSelfSync: true
 });
 
 await sock.relayMessage(m.chat, {
-  text: "Sakata #1"
+  text: "XzyBaileys"
 }, {
   noSelfSync: true
 });
@@ -519,18 +519,16 @@ const sock = makeWASocket({
 
 ## 🆘 Support & Contact
 
-Having trouble installing or configuring SAKATA BAILEYS?
+Having trouble installing or configuring XzyBaileys?
 
-Contact the developer for assistance.
-
-- Developer: [@sakata_real](https://t.me/sakata_real)
-- Update Channel: [@infobaileys](https://t.me/infobaileys)
+Contact the developer.
+- Developer: [@maklowwh](https://t.me/maklowwh)
+- Update Channel: [@baileys4xe](https://t.me/baileys4xe)
 
 ---
 
 <p align="center">
-  <b>🚀 SAKATA BAILEYS</b><br>
-  Modified WhatsApp Web API By Sakata Official
+  <b>🚀 </b>XzyBaileys<br>
+  Modified WhatsApp Web API By XzyBaileys
   <br><br>
-  Made with ❤️ by Sakata Official
-</p>
+  Made with ❤️ by XzyBaileys
